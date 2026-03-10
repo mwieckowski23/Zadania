@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Interaktywny Przycisk</title>
+</head>
+<body>
+
+    <button id="test">Test</button>
+
+    <script>
+        const przycisk = document.getElementById('test');
+
+        przycisk.onmouseover = function() {
+            alert("Najechałeś kursorem na przycisk");
+        };
+
+        przycisk.onmouseout = function() {
+            alert("Kursor opuścił obszar przycisku");
+        };
+    </script>
+
+</body>
+</html>
